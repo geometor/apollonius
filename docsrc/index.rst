@@ -60,7 +60,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <conics/people/index>` — Apollonius, Menaechmus, Euclid, Archimedes, Eutocius, Pappus, Halley, Heiberg, and Heath
-      * :doc:`Concordance <conics/concordance>` & :doc:`Bibliography <conics/bibliography>` — Proposition cross-reference and critical sources
+      * :doc:`Concordance <conics/concordance>` & :doc:`Bibliography </bibliography/index>` — Proposition cross-reference and critical sources
       * :doc:`Glossary <conics/glossary>` — Greek conic terminology (*parabole*, *elleipsis*, *hyperbole*, *diorismos*)
 
    .. container:: home-col
@@ -78,8 +78,10 @@ Reference & Project
    conics/index
    reconstructed/index
    conics/people/index
-   conics/bibliography
+   bibliography/index
    usage/index
    about/index
    modules/index
 
+   sources/index
+   concordance
