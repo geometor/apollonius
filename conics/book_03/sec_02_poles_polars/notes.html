@@ -58,10 +58,16 @@
           <a href="../../index.html" class="is-active" aria-selected="true" >Conics</a>
         </li>
         <li>
-          <a href="../../bibliography.html"  >Bibliography</a>
+          <a href="../../people/index.html"  >People</a>
         </li>
         <li>
-          <a href="../../people/index.html"  >People</a>
+          <a href="../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../concordance.html"  >Concordance</a>
         </li>
         <li>
           <a href="../../../about/index.html"  >About</a>
@@ -81,9 +87,6 @@
             <span class="book-crumb-sep" aria-hidden="true">/</span>
             <a class="book-crumb-link" href="index.html">Notes</a>
           </nav>
-          <div class="book-provenance-badges">
-            <a class="book-badge folio-badge folio-link" href="https://archive.org/details/treatiseonconics00apolrich#page/n282/mode/1up" target="_blank" rel="noopener" title="View Folio Heath 1896, pp. 102–108 (PDF 282–288)">Folio Heath 1896, pp. 102–108 (PDF 282–288)</a>
-          </div>
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
@@ -114,7 +117,7 @@
         <h2>2. Bridge to <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code> &amp; Lean <code class="docutils literal notranslate"><span class="pre">mathlib4</span></code> (<code class="docutils literal notranslate"><span class="pre">PolePolar.lean</span></code>)<a class="headerlink" href="#bridge-to-geometor-pappus-lean-mathlib4-polepolar-lean" title="Link to this heading">¶</a></h2>
         <p>Propositions 62–66 (<cite>III.30–40</cite>) are the historical birthplace of <strong>projective polarity</strong>:</p>
         <ul class="simple">
-        <li><p>In homogeneous coordinates with symmetric <span class="geom-eq-marker" data-assert-equal="3 \times 3" hidden></span> conic matrix <span class="geom-eq-marker" data-assert-equal="Q" hidden></span>, the polar of <span class="geom-ref" data-ref="T" title="T">T</span> is the linear form <span class="geom-eq-marker" data-assert-equal="x \mapsto x^\top Q T" hidden></span>, and harmonic cross-ratio <span class="geom-eq-marker" data-assert-equal="(T, M; R, R') = -1" hidden></span> holds over any field of characteristic <span class="geom-eq-marker" data-assert-equal="\neq 2" hidden></span>—formalized algebraically in Lean 4’s <a class="citation-ref" id="occ-cite-mathlib4-polepolar-1" href="../../bibliography.html#cite-mathlib4-polepolar" data-cite="mathlib4:polepolar" title="Bibliography: Primary Public Domain editions, ancient and medieval witnesses, early-modern reconstructions, and GEOMETOR ecosystem references cited via…">Mathlib QuadraticForm.PolePolar</a> and modeled constructively in <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code>.</p></li>
+        <li><p>In homogeneous coordinates with symmetric <span class="geom-eq-marker" data-assert-equal="3 \times 3" hidden></span> conic matrix <span class="geom-eq-marker" data-assert-equal="Q" hidden></span>, the polar of <span class="geom-ref" data-ref="T" title="T">T</span> is the linear form <span class="geom-eq-marker" data-assert-equal="x \mapsto x^\top Q T" hidden></span>, and harmonic cross-ratio <span class="geom-eq-marker" data-assert-equal="(T, M; R, R') = -1" hidden></span> holds over any field of characteristic <span class="geom-eq-marker" data-assert-equal="\neq 2" hidden></span>—formalized algebraically in Lean 4’s <span class="citation-ref" data-cite="mathlib4:polepolar" title="Lean Community (mathlib4) — Mathlib.LinearAlgebra.QuadraticForm.PolePolar / Projective Conic Polarity (Lean 4 Formal Mathematical Library)">Mathlib QuadraticForm.PolePolar</span> and modeled constructively in <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code>.</p></li>
         <li><p>Crucially, <code class="docutils literal notranslate"><span class="pre">sympy.geometry</span></code> still <strong>lacks</strong> general conic <cite>polar_line</cite> and <cite>pole_point</cite> methods—one of the primary capabilities catalogued in our <a class="reference internal" href="../../concordance.html"><span class="doc">Concordance Gap Audit</span></a>.</p></li>
         </ul>
         </section>
@@ -190,6 +193,8 @@
       <ul>
         <li><a href="../../../types/book.html">book</a></li>
         <li><a href="../../../types/person.html">person</a></li>
+        <li><a href="../../../types/reference.html">reference</a></li>
+        <li><a href="../../../types/source_record.html">source_record</a></li>
       </ul>
     </aside>
   </div>

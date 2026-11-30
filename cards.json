@@ -74,6 +74,272 @@
         "about-textual-transmission"
       ]
     },
+    "bibliography/archimedes-heath1897": {
+      "id": "bibliography/archimedes-heath1897",
+      "docname": "bibliography/archimedes-heath1897",
+      "type": "reference",
+      "title": "Archimedes (ed. Sir Thomas Little Heath) (1897)",
+      "url": "https://geometor.github.io/apollonius/bibliography/archimedes-heath1897.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: archimedes:heath1897 - Work: The Works of Archimedes, Edited in Modern Notation with Introductory Chapters - Publication / Locus: Cambridge: At the University Press, 1897 (Supplement: The Method…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Archimedes (ed. Sir Thomas Little Heath) (1897)",
+      "facets": {
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "archimedes_heath1897"
+      },
+      "labels": [
+        "cite-archimedes-heath1897"
+      ]
+    },
+    "bibliography/balsam-1861": {
+      "id": "bibliography/balsam-1861",
+      "docname": "bibliography/balsam-1861",
+      "type": "reference",
+      "title": "Hugo Balsam (1861)",
+      "url": "https://geometor.github.io/apollonius/bibliography/balsam-1861.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: balsam:1861 - Work: Des Apollonius von Perga sieben Bücher über Kegelschnitte nebst dem durch Halley wieder hergestellten achten Buche - Publication / Locus: Berlin: Georg Reimer, 1861…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Hugo Balsam (1861)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1861"
+      },
+      "bib": {
+        "citation_key": "balsam_1861"
+      },
+      "labels": [
+        "cite-balsam-1861"
+      ]
+    },
+    "bibliography/euclid-heath1908": {
+      "id": "bibliography/euclid-heath1908",
+      "docname": "bibliography/euclid-heath1908",
+      "type": "reference",
+      "title": "Euclid (trans. Sir Thomas Little Heath) (1908)",
+      "url": "https://geometor.github.io/apollonius/bibliography/euclid-heath1908.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: euclid:heath1908 - Work: The Thirteen Books of Euclid’s Elements (3 vols.) - Publication / Locus: Cambridge: At the University Press, 1908 (2nd ed. 1926); GEOMETOR • euclid - Apparatus Note…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Euclid (trans. Sir Thomas Little Heath) (1908)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_heath1908"
+      },
+      "labels": [
+        "cite-euclid-heath1908"
+      ]
+    },
+    "bibliography/halley-1706": {
+      "id": "bibliography/halley-1706",
+      "docname": "bibliography/halley-1706",
+      "type": "reference",
+      "title": "Apollonius of Perga (ed. Edmond Halley) (1706)",
+      "url": "https://geometor.github.io/apollonius/bibliography/halley-1706.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: halley:1706 - Work: Apollonii Pergaei De Sectione Rationis Libri Duo ex Arabico MSto Latine Versi; Accedunt Ejusdem De Sectione Spatii Libri Duo Restituti - Publication / Locus: Oxford: E Theatro…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga (ed. Edmond Halley) (1706)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1706"
+      },
+      "bib": {
+        "citation_key": "halley_1706"
+      },
+      "labels": [
+        "cite-halley-1706"
+      ]
+    },
+    "bibliography/halley-1710": {
+      "id": "bibliography/halley-1710",
+      "docname": "bibliography/halley-1710",
+      "type": "reference",
+      "title": "Apollonius of Perga (ed. Edmond Halley) (1710)",
+      "url": "https://geometor.github.io/apollonius/bibliography/halley-1710.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: halley:1710 - Work: Apollonii Pergaei Conicorum Libri Octo, et Sereni Antissensis De Sectione Cylindri & Coni Libri Duo - Publication / Locus: Oxford: E Theatro Sheldoniano, 1710 - Apparatus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga (ed. Edmond Halley) (1710)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1710"
+      },
+      "bib": {
+        "citation_key": "halley_1710"
+      },
+      "labels": [
+        "cite-halley-1710"
+      ]
+    },
+    "bibliography/heath-1896": {
+      "id": "bibliography/heath-1896",
+      "docname": "bibliography/heath-1896",
+      "type": "reference",
+      "title": "Apollonius of Perga (ed. Sir Thomas Little Heath) (1896)",
+      "url": "https://geometor.github.io/apollonius/bibliography/heath-1896.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: heath:1896 - Work: Treatise on Conic Sections, Edited in Modern Notation with Introductions Including an Essay on the Earlier History of the Subject - Publication / Locus: Cambridge: At the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga (ed. Sir Thomas Little Heath) (1896)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1896"
+      },
+      "bib": {
+        "citation_key": "heath_1896"
+      },
+      "labels": [
+        "cite-heath-1896"
+      ]
+    },
+    "bibliography/heiberg-1891": {
+      "id": "bibliography/heiberg-1891",
+      "docname": "bibliography/heiberg-1891",
+      "type": "reference",
+      "title": "Apollonius of Perga (ed. Johan Ludvig Heiberg) (1891)",
+      "url": "https://geometor.github.io/apollonius/bibliography/heiberg-1891.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: heiberg:1891 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. I - Publication / Locus: Leipzig: B. G. Teubner, 1891 - Apparatus Note: Definitive critical Greek text…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga (ed. Johan Ludvig Heiberg) (1891)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "heiberg_1891"
+      },
+      "labels": [
+        "cite-heiberg-1891"
+      ]
+    },
+    "bibliography/heiberg-1893": {
+      "id": "bibliography/heiberg-1893",
+      "docname": "bibliography/heiberg-1893",
+      "type": "reference",
+      "title": "Apollonius of Perga (ed. Johan Ludvig Heiberg) (1893)",
+      "url": "https://geometor.github.io/apollonius/bibliography/heiberg-1893.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: heiberg:1893 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. II - Publication / Locus: Leipzig: B. G. Teubner, 1893 - Apparatus Note: Completion of Book IV, extant…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Apollonius of Perga (ed. Johan Ludvig Heiberg) (1893)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "heiberg_1893"
+      },
+      "labels": [
+        "cite-heiberg-1893"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/apollonius/bibliography/",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Works cited and referenced inside the original treatises (through 190 BCE).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "conics-bibliography"
+      ]
+    },
+    "bibliography/nix-1889": {
+      "id": "bibliography/nix-1889",
+      "docname": "bibliography/nix-1889",
+      "type": "reference",
+      "title": "Ludwig M. L. Nix (1889)",
+      "url": "https://geometor.github.io/apollonius/bibliography/nix-1889.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: nix:1889 - Work: Das fünfte Buch der Conica des Apollonius von Perga in der arabischen Übersetzung des Thabit ibn Corrah - Publication / Locus: Leipzig: W. Drugulin, 1889 - Apparatus Note: Arabic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Ludwig M. L. Nix (1889)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1889"
+      },
+      "bib": {
+        "citation_key": "nix_1889"
+      },
+      "labels": [
+        "cite-nix-1889"
+      ]
+    },
+    "bibliography/viete-1600": {
+      "id": "bibliography/viete-1600",
+      "docname": "bibliography/viete-1600",
+      "type": "reference",
+      "title": "François Viète (1600)",
+      "url": "https://geometor.github.io/apollonius/bibliography/viete-1600.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: viete:1600 - Work: Apollonius Gallus, seu Exsuscitata Apollonii Pergaei Περὶ Ἐπαφῶν Geometria - Publication / Locus: Paris: David Le Clerc, 1600 - Apparatus Note: Classical Euclidean…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "François Viète (1600)",
+      "facets": {
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE",
+        "edition_year": "1600"
+      },
+      "bib": {
+        "citation_key": "viete_1600"
+      },
+      "labels": [
+        "cite-viete-1600"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -86,37 +352,24 @@
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "conics/bibliography": {
-      "id": "conics/bibliography",
-      "docname": "conics/bibliography",
-      "type": "section",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/apollonius/conics/bibliography.html",
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/apollonius/concordance.html",
       "kicker": "GEOMETOR • apollonius",
-      "description": "Primary Public Domain editions, ancient and medieval witnesses, early-modern reconstructions, and GEOMETOR ecosystem references cited via :cite: across the Conics codex.",
-      "description_source": "fallback",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following apollonius.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
-      "image_alt": "Bibliography",
+      "image_alt": "Concordance",
       "labels": [
-        "bibliography",
-        "conics-bibliography",
-        "cite-heath-1896",
-        "cite-heiberg-1891",
-        "cite-heiberg-1893",
-        "cite-halley-1710",
-        "cite-halley-1706",
-        "cite-nix-1889",
-        "cite-balsam-1861",
+        "apollonius-concordance",
         "cite-zeuthen-1886",
         "cite-hultsch-1877",
-        "cite-euclid-heath1908",
-        "cite-archimedes-heath1897",
-        "cite-viete-1600",
         "cite-kepler-1604",
-        "cite-descartes-1637",
         "cite-kimberling-etc",
-        "cite-wildberger-2005",
-        "cite-mathlib4-polepolar"
+        "cite-wildberger-2005"
       ]
     },
     "conics/book_01/index": {
@@ -2356,6 +2609,70 @@
         ]
       }
     },
+    "sources/descartes-1637": {
+      "id": "sources/descartes-1637",
+      "docname": "sources/descartes-1637",
+      "type": "source_record",
+      "title": "René Descartes (1637)",
+      "url": "https://geometor.github.io/apollonius/sources/descartes-1637.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: descartes:1637 - Work: La Géométrie (Books I–II: Problem of Pappus on Three, Four, and Many Lines) - Publication / Locus: Leiden: Jan Maire, 1637 - Apparatus Note: Solves the Apollonius–Pappus…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "René Descartes (1637)",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1637"
+      },
+      "bib": {
+        "citation_key": "descartes_1637"
+      },
+      "labels": [
+        "cite-descartes-1637"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/apollonius/sources/",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/mathlib4-polepolar": {
+      "id": "sources/mathlib4-polepolar",
+      "docname": "sources/mathlib4-polepolar",
+      "type": "source_record",
+      "title": "Lean Community (mathlib4) (2024–2026)",
+      "url": "https://geometor.github.io/apollonius/sources/mathlib4-polepolar.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Citation Key: mathlib4:polepolar - Work: Mathlib.LinearAlgebra.QuadraticForm.PolePolar / Projective Conic Polarity - Publication / Locus: Lean 4 Formal Mathematical Library - Apparatus Note: Formalizes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Lean Community (mathlib4) (2024–2026)",
+      "facets": {
+        "year": "2024",
+        "year_sort": 2024,
+        "year_display": "2024",
+        "edition_year": "2026"
+      },
+      "bib": {
+        "citation_key": "mathlib4_polepolar"
+      },
+      "labels": [
+        "cite-mathlib4-polepolar"
+      ]
+    },
     "usage/index": {
       "id": "usage/index",
       "docname": "usage/index",
@@ -2380,25 +2697,24 @@
     "apollonius-about": "about/index",
     "apollonius-mission": "about/index",
     "about-textual-transmission": "about/textual-transmission",
-    "bibliography": "conics/bibliography",
-    "conics-bibliography": "conics/bibliography",
-    "cite-heath-1896": "conics/bibliography",
-    "cite-heiberg-1891": "conics/bibliography",
-    "cite-heiberg-1893": "conics/bibliography",
-    "cite-halley-1710": "conics/bibliography",
-    "cite-halley-1706": "conics/bibliography",
-    "cite-nix-1889": "conics/bibliography",
-    "cite-balsam-1861": "conics/bibliography",
-    "cite-zeuthen-1886": "conics/bibliography",
-    "cite-hultsch-1877": "conics/bibliography",
-    "cite-euclid-heath1908": "conics/bibliography",
-    "cite-archimedes-heath1897": "conics/bibliography",
-    "cite-viete-1600": "conics/bibliography",
-    "cite-kepler-1604": "conics/bibliography",
-    "cite-descartes-1637": "conics/bibliography",
-    "cite-kimberling-etc": "conics/bibliography",
-    "cite-wildberger-2005": "conics/bibliography",
-    "cite-mathlib4-polepolar": "conics/bibliography",
+    "cite-archimedes-heath1897": "bibliography/archimedes-heath1897",
+    "cite-balsam-1861": "bibliography/balsam-1861",
+    "cite-euclid-heath1908": "bibliography/euclid-heath1908",
+    "cite-halley-1706": "bibliography/halley-1706",
+    "cite-halley-1710": "bibliography/halley-1710",
+    "cite-heath-1896": "bibliography/heath-1896",
+    "cite-heiberg-1891": "bibliography/heiberg-1891",
+    "cite-heiberg-1893": "bibliography/heiberg-1893",
+    "bibliography": "bibliography/index",
+    "conics-bibliography": "bibliography/index",
+    "cite-nix-1889": "bibliography/nix-1889",
+    "cite-viete-1600": "bibliography/viete-1600",
+    "apollonius-concordance": "concordance",
+    "cite-zeuthen-1886": "concordance",
+    "cite-hultsch-1877": "concordance",
+    "cite-kepler-1604": "concordance",
+    "cite-kimberling-etc": "concordance",
+    "cite-wildberger-2005": "concordance",
     "unit-1-book-1-en": "conics/book_01/index",
     "unit-1-book-1-summary": "conics/book_01/index",
     "unit-1-book-1-notes": "conics/book_01/index",
@@ -2515,6 +2831,9 @@
     "unit-7-lost-works-pappus-summary": "reconstructed/index",
     "unit-7-lost-works-pappus-notes": "reconstructed/index",
     "conics-lost-works": "reconstructed/index",
+    "cite-descartes-1637": "sources/descartes-1637",
+    "sources": "sources/index",
+    "cite-mathlib4-polepolar": "sources/mathlib4-polepolar",
     "usage": "usage/index"
   }
 }
