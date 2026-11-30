@@ -11,6 +11,9 @@
 :edition_year: 1896
 :hero: /_static/figures/fig_problem_of_apollonius_ccc.svg
 :folio: Heath 1896, Intro pp. lxviii, cxxv–clvi (PDF 76, 133–164); Pappus Synagoge VII
+:kicker: Domain of Analysis · Pappus Synagoge VII · 6 Lost Treatises
+:description: Restorations of Apollonius's six two-book treatises from the ancient Treasury of Analysis: Cutting Off of a Ratio, Cutting Off of an Area, Determinate Section, Tangencies (CCC), Inclinations…
+:card_image: _static/figures/fig_problem_of_apollonius_ccc.svg
 
 .. _unit-7-lost-works-pappus-en:
 .. _unit-7-lost-works-pappus-summary:

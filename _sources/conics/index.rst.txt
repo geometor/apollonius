@@ -13,6 +13,9 @@
 :folio: Heath 1896, Props. 1–147 [Books I–VII], pp. 1–254 (PDF 181–434)
 :hero: /_static/figures/fig_oblique_cone_sections.svg
 :excerpt: Apollonius of Perga's foundational treatise on conic sections, generating parabola, ellipse, and hyperbola from a single oblique cone and establishing asymptotes, focal properties, normals, and conjugate diameters.
+:kicker: Heath Critical Edition · 1896 · Books I–VII · 147 Propositions
+:description: Apollonius's masterwork on second-degree curves, spanning cone sections, diameters and asymptotes, harmonic poles.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. _conics-codex:
 
