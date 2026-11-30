@@ -19,45 +19,13 @@ Apollonius of Perga
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: conics/index
+   :layout: hero
+   :highlights: Preface & Letters <conics/preface/index>, Book I <conics/book_01/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_oblique_cone_sections.svg
-         :alt: Parabola, ellipse, and hyperbola cut from a single oblique cone
-         :target: conics/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Heath Critical Edition · 1896 · Books I–VII · 147 Propositions
-
-      **Conics (*Κωνικά*)** — Apollonius's masterwork on second-degree curves, spanning cone sections, diameters and asymptotes, harmonic poles and polars, central foci, normals and evolutes, congruence and similarity, and the conjugate-diameter theorems.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Conics → <conics/index>`
-         * :doc:`Preface & Letters → <conics/preface/index>`
-         * :doc:`Start at Book I → <conics/book_01/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_problem_of_apollonius_ccc.svg
-         :alt: Problem of Apollonius — circle tangent to three given circles
-         :target: reconstructed/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Domain of Analysis · Pappus Synagoge VII · 6 Lost Treatises
-
-      **Reconstructed Analytic Works** — Restorations of Apollonius's six two-book treatises from the ancient *Treasury of Analysis*: *Cutting Off of a Ratio*, *Cutting Off of an Area*, *Determinate Section*, *Tangencies* (*CCC*), *Inclinations* (*Neusis*), and *Plane Loci*.
-
-      .. container:: home-actions
-
-         * :doc:`Open Reconstructed Works → <reconstructed/index>`
-         * :doc:`On Tangencies (CCC) → <reconstructed/sec_01_tangencies/index>`
-         * :doc:`Plane Loci → <reconstructed/sec_02_plane_loci/index>`
+.. card:: reconstructed/index
+   :layout: hero
+   :highlights: On Tangencies (CCC) <reconstructed/sec_01_tangencies/index>, Plane Loci <reconstructed/sec_02_plane_loci/index>
 
 Key Features
 ------------
