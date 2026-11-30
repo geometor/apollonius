@@ -352,24 +352,152 @@
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image_alt": "Changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hultsch-1877": {
+      "id": "concordance/hultsch-1877",
+      "docname": "concordance/hultsch-1877",
+      "type": "reference",
+      "title": "Hultsch 1877",
+      "url": "https://geometor.github.io/apollonius/concordance/hultsch-1877.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Pappus of Alexandria (ed. Friedrich Hultsch) (1877) (ca. 340 CE) - Citation Key: hultsch:1877 - Work: Pappi Alexandrini Collectionis quae supersunt, Vol. II (Book VII: Domain of Analysis) - Publication /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Hultsch 1877",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1877",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hultsch_1877"
+      },
+      "labels": [
+        "cite-hultsch-1877"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/apollonius/concordance.html",
+      "url": "https://geometor.github.io/apollonius/concordance/",
       "kicker": "GEOMETOR • apollonius",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following apollonius.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "apollonius-concordance",
-        "cite-zeuthen-1886",
-        "cite-hultsch-1877",
-        "cite-kepler-1604",
-        "cite-kimberling-etc",
+        "apollonius-concordance"
+      ]
+    },
+    "concordance/kepler-1604": {
+      "id": "concordance/kepler-1604",
+      "docname": "concordance/kepler-1604",
+      "type": "reference",
+      "title": "Kepler 1604",
+      "url": "https://geometor.github.io/apollonius/concordance/kepler-1604.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Johannes Kepler (1604) (1604) - Citation Key: kepler:1604 - Work: Ad Vitellionem Paralipomena, Quibus Astronomiae Pars Optica Traditur (Cap. IV, §4: De Coni Sectionibus) - Publication / Locus: Frankfurt…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Kepler 1604",
+      "facets": {
+        "year": "1604",
+        "year_sort": 1604,
+        "year_display": "1604",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_1604"
+      },
+      "labels": [
+        "cite-kepler-1604"
+      ]
+    },
+    "concordance/kimberling-etc": {
+      "id": "concordance/kimberling-etc",
+      "docname": "concordance/kimberling-etc",
+      "type": "reference",
+      "title": "Kimberling Etc",
+      "url": "https://geometor.github.io/apollonius/concordance/kimberling-etc.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Clark Kimberling (1998–2026) (1998) - Citation Key: kimberling:etc - Work: Encyclopedia of Triangle Centers (ETC) - Publication / Locus: University of Evansville / GEOMETOR • etc - Apparatus Note: Catalogues…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Kimberling Etc",
+      "facets": {
+        "year": "1998",
+        "year_sort": 1998,
+        "year_display": "1998",
+        "edition_year": "2026",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "concordance/wildberger-2005": {
+      "id": "concordance/wildberger-2005",
+      "docname": "concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Wildberger 2005",
+      "url": "https://geometor.github.io/apollonius/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Norman J. Wildberger (2005) (2005) - Citation Key: wildberger:2005 - Work: Divine Proportions: Rational Trigonometry to Universal Geometry - Publication / Locus: Sydney: Wild Egg, 2005; GEOMETOR • wildberger…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Wildberger 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
         "cite-wildberger-2005"
+      ]
+    },
+    "concordance/zeuthen-1886": {
+      "id": "concordance/zeuthen-1886",
+      "docname": "concordance/zeuthen-1886",
+      "type": "reference",
+      "title": "Zeuthen 1886",
+      "url": "https://geometor.github.io/apollonius/concordance/zeuthen-1886.html",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Hieronymus Georg Zeuthen (1886) (1886) - Citation Key: zeuthen:1886 - Work: Die Lehre von den Kegelschnitten im Altertum - Publication / Locus: Copenhagen: Andr. Fred. Höst & Sohn, 1886 - Apparatus Note…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image_alt": "Zeuthen 1886",
+      "facets": {
+        "year": "1886",
+        "year_sort": 1886,
+        "year_display": "1886",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "zeuthen_1886"
+      },
+      "labels": [
+        "cite-zeuthen-1886"
       ]
     },
     "conics/book_01/index": {
@@ -2709,12 +2837,12 @@
     "conics-bibliography": "bibliography/index",
     "cite-nix-1889": "bibliography/nix-1889",
     "cite-viete-1600": "bibliography/viete-1600",
-    "apollonius-concordance": "concordance",
-    "cite-zeuthen-1886": "concordance",
-    "cite-hultsch-1877": "concordance",
-    "cite-kepler-1604": "concordance",
-    "cite-kimberling-etc": "concordance",
-    "cite-wildberger-2005": "concordance",
+    "cite-hultsch-1877": "concordance/hultsch-1877",
+    "apollonius-concordance": "concordance/index",
+    "cite-kepler-1604": "concordance/kepler-1604",
+    "cite-kimberling-etc": "concordance/kimberling-etc",
+    "cite-wildberger-2005": "concordance/wildberger-2005",
+    "cite-zeuthen-1886": "concordance/zeuthen-1886",
     "unit-1-book-1-en": "conics/book_01/index",
     "unit-1-book-1-summary": "conics/book_01/index",
     "unit-1-book-1-notes": "conics/book_01/index",

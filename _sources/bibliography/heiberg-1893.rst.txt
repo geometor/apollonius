@@ -4,7 +4,7 @@
 :edition_year: 1893
 :card_ref: pappus:synagoge/index
 :citation_key: heiberg_1893
-:description: - Citation Key: heiberg:1893 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. II - Publication / Locus: Leipzig: B. G. Teubner, 1893 - Apparatus Note: Completion of Book IV, extant…
+:description: Citation Key: heiberg:1893 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. II - Publication / Locus: Leipzig: B. G. Teubner, 1893 - Apparatus Note: Completion of Book IV, extant…
 
 .. _cite-heiberg-1893:
 

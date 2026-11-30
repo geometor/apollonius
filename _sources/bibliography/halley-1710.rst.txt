@@ -3,7 +3,7 @@
 :year_label: ca. 200 BCE
 :edition_year: 1710
 :citation_key: halley_1710
-:description: - Citation Key: halley:1710 - Work: Apollonii Pergaei Conicorum Libri Octo, et Sereni Antissensis De Sectione Cylindri & Coni Libri Duo - Publication / Locus: Oxford: E Theatro Sheldoniano, 1710 - Apparatus…
+:description: Citation Key: halley:1710 - Work: Apollonii Pergaei Conicorum Libri Octo, et Sereni Antissensis De Sectione Cylindri & Coni Libri Duo - Publication / Locus: Oxford: E Theatro Sheldoniano, 1710 - Apparatus…
 
 .. _cite-halley-1710:
 
