@@ -3,7 +3,7 @@
 :year_label: ca. 200 BCE
 :edition_year: 1896
 :citation_key: heath_1896
-:description: - Citation Key: heath:1896 - Work: Treatise on Conic Sections, Edited in Modern Notation with Introductions Including an Essay on the Earlier History of the Subject - Publication / Locus: Cambridge: At the…
+:description: Citation Key: heath:1896 - Work: Treatise on Conic Sections, Edited in Modern Notation with Introductions Including an Essay on the Earlier History of the Subject - Publication / Locus: Cambridge: At the…
 
 .. _cite-heath-1896:
 

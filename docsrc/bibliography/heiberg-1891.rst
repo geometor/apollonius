@@ -3,7 +3,7 @@
 :year_label: ca. 200 BCE
 :edition_year: 1891
 :citation_key: heiberg_1891
-:description: - Citation Key: heiberg:1891 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. I - Publication / Locus: Leipzig: B. G. Teubner, 1891 - Apparatus Note: Definitive critical Greek text…
+:description: Citation Key: heiberg:1891 - Work: Apollonii Pergaei quae Graece exstant cum commentariis antiquis, Vol. I - Publication / Locus: Leipzig: B. G. Teubner, 1891 - Apparatus Note: Definitive critical Greek text…
 
 .. _cite-heiberg-1891:
 

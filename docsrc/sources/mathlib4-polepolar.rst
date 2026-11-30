@@ -2,7 +2,7 @@
 :year: 2024
 :edition_year: 2026
 :citation_key: mathlib4_polepolar
-:description: - Citation Key: mathlib4:polepolar - Work: Mathlib.LinearAlgebra.QuadraticForm.PolePolar / Projective Conic Polarity - Publication / Locus: Lean 4 Formal Mathematical Library - Apparatus Note: Formalizes…
+:description: Citation Key: mathlib4:polepolar - Work: Mathlib.LinearAlgebra.QuadraticForm.PolePolar / Projective Conic Polarity - Publication / Locus: Lean 4 Formal Mathematical Library - Apparatus Note: Formalizes…
 
 .. _cite-mathlib4-polepolar:
 

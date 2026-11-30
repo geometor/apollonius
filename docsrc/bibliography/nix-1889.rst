@@ -3,7 +3,7 @@
 :year_label: ca. 200 BCE
 :edition_year: 1889
 :citation_key: nix_1889
-:description: - Citation Key: nix:1889 - Work: Das fünfte Buch der Conica des Apollonius von Perga in der arabischen Übersetzung des Thabit ibn Corrah - Publication / Locus: Leipzig: W. Drugulin, 1889 - Apparatus Note: Arabic…
+:description: Citation Key: nix:1889 - Work: Das fünfte Buch der Conica des Apollonius von Perga in der arabischen Übersetzung des Thabit ibn Corrah - Publication / Locus: Leipzig: W. Drugulin, 1889 - Apparatus Note: Arabic…
 
 .. _cite-nix-1889:
 

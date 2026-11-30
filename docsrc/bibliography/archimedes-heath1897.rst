@@ -3,7 +3,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1912
 :citation_key: archimedes_heath1897
-:description: - Citation Key: archimedes:heath1897 - Work: The Works of Archimedes, Edited in Modern Notation with Introductory Chapters - Publication / Locus: Cambridge: At the University Press, 1897 (Supplement: The Method…
+:description: Citation Key: archimedes:heath1897 - Work: The Works of Archimedes, Edited in Modern Notation with Introductory Chapters - Publication / Locus: Cambridge: At the University Press, 1897 (Supplement: The Method…
 
 .. _cite-archimedes-heath1897:
 

@@ -3,7 +3,7 @@
 :year_label: ca. 200 BCE
 :edition_year: 1706
 :citation_key: halley_1706
-:description: - Citation Key: halley:1706 - Work: Apollonii Pergaei De Sectione Rationis Libri Duo ex Arabico MSto Latine Versi; Accedunt Ejusdem De Sectione Spatii Libri Duo Restituti - Publication / Locus: Oxford: E Theatro…
+:description: Citation Key: halley:1706 - Work: Apollonii Pergaei De Sectione Rationis Libri Duo ex Arabico MSto Latine Versi; Accedunt Ejusdem De Sectione Spatii Libri Duo Restituti - Publication / Locus: Oxford: E Theatro…
 
 .. _cite-halley-1706:
 
