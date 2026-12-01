@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 139–159 (PDF 319–339)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_normals_evolute.svg
+:excerpt: Characterizes normals as shortest and longest lines from points on the principal axis to a conic and establishes the constant subnormal of the parabola and linear subnormal laws of central conics.
+:card_image: _static/figures/fig_normals_evolute.svg
 
 .. _conc-v-1-34-subnormals:
 

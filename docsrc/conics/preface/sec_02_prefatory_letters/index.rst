@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. lxix–lxxv (PDF 77–83)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_oblique_cone_sections.svg
+:excerpt: Presents Apollonius's surviving prefatory letters to Eudemus of Pergamum and King Attalus, setting out the scope, originality, and problem-solving purpose of Books I through VII.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. folio:: Heath 1896, pp. lxix–lxxv (PDF 77–83)
 

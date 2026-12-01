@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 168–179 (PDF 348–359)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_normals_evolute.svg
+:card_image: _static/figures/fig_normals_evolute.svg
 
 .. _conc-v-51-63-evolute:
 

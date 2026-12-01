@@ -5,6 +5,8 @@
 :title: Book II: Asymptotes, Conjugate Hyperbolas & Secant Intercepts
 :hero: /_static/figures/fig_hyperbola_asymptotes_secant.svg
 :folio: Heath 1896, Props. 28–53 [II. 1–53], pp. 53–94 (PDF 233–274)
+:excerpt: Constructs the asymptotes of the hyperbola and conjugate hyperbolas, proves the asymptotic coordinate law and equal secant intercepts, and solves compass-and-straightedge constructions of axes and tangents.
+:card_image: _static/figures/fig_hyperbola_asymptotes_secant.svg
 
 .. _unit-2-book-2-en:
 .. _unit-2-book-2-summary:

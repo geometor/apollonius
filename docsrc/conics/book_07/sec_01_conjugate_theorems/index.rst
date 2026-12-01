@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 221–254 (PDF 401–434)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_conjugate_diameters_theorems.svg
+:card_image: _static/figures/fig_conjugate_diameters_theorems.svg
 
 .. _conc-vii-12-31-apollonius-theorems:
 

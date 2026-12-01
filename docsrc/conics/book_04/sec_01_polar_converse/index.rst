@@ -5,6 +5,8 @@
 :folio: Heath 1896, p. 126 (PDF 306)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_harmonic_pole_polar.svg
+:excerpt: Proves the converse harmonic-polar theorems characterizing when chords and secants through an external pole meet a conic or its opposite branches in harmonically divided points.
+:card_image: _static/figures/fig_harmonic_pole_polar.svg
 
 .. _conc-iv-1-23-polar-converse:
 

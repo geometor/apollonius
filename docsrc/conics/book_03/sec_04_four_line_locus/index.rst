@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 119–125 (PDF 299–305)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_three_four_line_locus.svg
+:excerpt: Derives the invariant product ratio of tangent intercepts and supplies the complete synthetic solution to the classical Three-Line and Four-Line Locus problem.
+:card_image: _static/figures/fig_three_four_line_locus.svg
 
 .. _conc-iii-53-56-four-line-locus:
 
