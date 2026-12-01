@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 8–14 (PDF 188–194)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_application_of_areas.svg
+:card_image: _static/figures/fig_application_of_areas.svg
 
 .. _conc-i-11-parabola:
 .. _conc-i-12-hyperbola:

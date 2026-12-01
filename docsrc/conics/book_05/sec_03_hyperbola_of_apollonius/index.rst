@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 180–186 (PDF 360–366)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_normals_evolute.svg
+:excerpt: Constructs all real normals from an arbitrary plane point to a given conic by intersecting the curve with Apollonius's auxiliary rectangular hyperbola passing through the point and conic center.
+:card_image: _static/figures/fig_normals_evolute.svg
 
 .. folio:: Heath 1896, pp. 180–186 (PDF 360–366)
 

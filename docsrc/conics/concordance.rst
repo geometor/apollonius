@@ -77,7 +77,7 @@ Books I, II, IV, V, VI, VII Prefaces — Intro Part II, Ch. I
 
 - **Codex Unit**: :doc:`/conics/preface/index` (Heath pp. lxix–lxxv · PDF 77–83)
 - **Geometric Plate**: —
-- **Euclid Foundations**: VI.27, VI.28, VI.29, XII.10
+- **Euclid Foundations**: :ref:`VI.27 <euclid:vi.27>`, :ref:`VI.28 <euclid:vi.28>`, :ref:`VI.29 <euclid:vi.29>`, :ref:`XII.10 <euclid:xii.10>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``archimedes``, ``pappus``
 - **Doctrinal Summary**: Epistolary prefaces to Eudemus and Attalus dividing Books I–IV (elementary foundation, ἀγωγὴ στοιχειώδης) from Books V–VIII (special extensions, περιουσιαστικώτερα).
 
@@ -88,7 +88,7 @@ I. 1–10 — The Cone (Introductory Props.)
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 1–8 · PDF 181–188)
 - **Geometric Plate**: ``fig_oblique_cone_sections.svg``
-- **Euclid Foundations**: III.35, VI.4, XI.Def.18
+- **Euclid Foundations**: :ref:`III.35 <euclid:iii.35>`, :ref:`VI.4 <euclid:vi.4>`, :ref:`XI.Def.18 <euclid:xi.def.18>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``, ``pappus``
 - **Doctrinal Summary**: Generation of the arbitrary oblique scalene circular double cone, axial triangle, parallel circular sections (I.4), and antiparallel subcontrary circular sections (I.5, I.9).
 
@@ -99,7 +99,7 @@ I. 11 — Proposition 1
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 8–9 · PDF 188–189)
 - **Geometric Plate**: ``fig_application_of_areas.svg``
-- **Euclid Foundations**: I.44, II.14, VI.4, VI.27
+- **Euclid Foundations**: :ref:`I.44 <euclid:i.44>`, :ref:`II.14 <euclid:ii.14>`, :ref:`VI.4 <euclid:vi.4>`, :ref:`VI.27 <euclid:vi.27>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``, ``archimedes``, ``wildberger``
 - **Doctrinal Summary**: Fundamental symptom of the Parabola (παραβολή): cutting plane parallel to a generator of the axial triangle yields QV² = PL · PV (y² = px), exact application of area.
 
@@ -110,7 +110,7 @@ I. 12 — Proposition 2
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 9–11 · PDF 189–191)
 - **Geometric Plate**: ``fig_application_of_areas.svg``
-- **Euclid Foundations**: II.6, VI.4, VI.29
+- **Euclid Foundations**: :ref:`II.6 <euclid:ii.6>`, :ref:`VI.4 <euclid:vi.4>`, :ref:`VI.29 <euclid:vi.29>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``, ``wildberger``
 - **Doctrinal Summary**: Fundamental symptom of the Hyperbola (ὑπερβολή): cutting plane meeting both napes yields QV² = PV · PL + (PL/PP') PV², application exceeding by a figure similar to d × p.
 
@@ -121,7 +121,7 @@ I. 13 — Proposition 3
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 11–13 · PDF 191–193)
 - **Geometric Plate**: ``fig_application_of_areas.svg``
-- **Euclid Foundations**: II.5, VI.4, VI.28
+- **Euclid Foundations**: :ref:`II.5 <euclid:ii.5>`, :ref:`VI.4 <euclid:vi.4>`, :ref:`VI.28 <euclid:vi.28>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``, ``archimedes``, ``wildberger``
 - **Doctrinal Summary**: Fundamental symptom of the Ellipse (ἔλλειψις): cutting plane meeting all generators of one nape yields QV² = PV · PL − (PL/PP') PV², application falling short by a figure similar to d × p.
 
@@ -132,7 +132,7 @@ I. 14, 15, 16 — Propositions 4–6
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 13–17 · PDF 193–197)
 - **Geometric Plate**: ``fig_oblique_cone_sections.svg``
-- **Euclid Foundations**: VI.4, VI.29
+- **Euclid Foundations**: :ref:`VI.4 <euclid:vi.4>`, :ref:`VI.29 <euclid:vi.29>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``pappus``
 - **Doctrinal Summary**: Opposite branches (αἱ ἀντικείμεναι) cut from the double cone have equal latus rectum and form a single two-branched curve with center bisecting PP' and secondary conjugate diameter.
 
@@ -143,7 +143,7 @@ I. 33–38 — Propositions 12–15
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 25–30 · PDF 205–210)
 - **Geometric Plate**: ``fig_tangent_harmonic_division.svg``
-- **Euclid Foundations**: II.5, II.6, III.16, VI.17
+- **Euclid Foundations**: :ref:`II.5 <euclid:ii.5>`, :ref:`II.6 <euclid:ii.6>`, :ref:`III.16 <euclid:iii.16>`, :ref:`VI.17 <euclid:vi.17>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``pappus``, ``mathlib4``
 - **Doctrinal Summary**: Tangent construction and harmonic division: TP = PV for the parabola (I.33, 35) and TP : TP' = PV : VP' (equivalently CT · CV = CP²) for central conics (I.34, 36–37).
 
@@ -154,7 +154,7 @@ I. 49–51 — Propositions 20–21
 
 - **Codex Unit**: :doc:`/conics/book_01/index` (Heath pp. 36–41 · PDF 216–221)
 - **Geometric Plate**: ``fig_tangent_harmonic_division.svg``
-- **Euclid Foundations**: I.43, VI.4
+- **Euclid Foundations**: :ref:`I.43 <euclid:i.43>`, :ref:`VI.4 <euclid:vi.4>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``wildberger``
 - **Doctrinal Summary**: Invariance of the conic symptom under transformation from the original cone-derived diameter to any new diameter QQ' and tangent at Q.
 
@@ -165,7 +165,7 @@ II. 1–14 — Propositions 28–35
 
 - **Codex Unit**: :doc:`/conics/book_02/index` (Heath pp. 53–62 · PDF 233–242)
 - **Geometric Plate**: ``fig_hyperbola_asymptotes_secant.svg``
-- **Euclid Foundations**: II.5, II.6, X.1
+- **Euclid Foundations**: :ref:`II.5 <euclid:ii.5>`, :ref:`II.6 <euclid:ii.6>`, :ref:`X.1 <euclid:x.1>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``archimedes``, ``descartes``
 - **Doctrinal Summary**: Construction of asymptotes (PL² = ¼ p·d), proof of non-intersection, bisected tangent segment LL' at P (II.3, 9), equal secant intercepts RQ = Q'R' (II.8, 16), asymptotic equation xy = const (II.12), and indefinite approach (II.14).
 
@@ -176,7 +176,7 @@ II. 15–23 — Propositions 28, 36–39
 
 - **Codex Unit**: :doc:`/conics/book_02/index` (Heath pp. 53, 62–64 · PDF 233, 242–244)
 - **Geometric Plate**: ``fig_hyperbola_asymptotes_secant.svg``
-- **Euclid Foundations**: II.6, VI.4
+- **Euclid Foundations**: :ref:`II.6 <euclid:ii.6>`, :ref:`VI.4 <euclid:vi.4>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``wildberger``
 - **Doctrinal Summary**: Opposite branches and conjugate hyperbolas share common asymptotes; conjugate diameters of original hyperbola swap transverse and secondary roles on the conjugate hyperbola.
 
@@ -187,7 +187,7 @@ II. 44–53 — Propositions 47–53
 
 - **Codex Unit**: :doc:`/conics/book_02/index` (Heath pp. 72–83 · PDF 252–263)
 - **Geometric Plate**: ``fig_tangent_harmonic_division.svg``
-- **Euclid Foundations**: III.17, III.31
+- **Euclid Foundations**: :ref:`III.17 <euclid:iii.17>`, :ref:`III.31 <euclid:iii.31>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``, ``pappus``
 - **Doctrinal Summary**: Finding a diameter, center, and principal orthogonal axes of a given conic; constructing tangents from an external point by harmonic division and compass-and-straightedge.
 
@@ -198,9 +198,9 @@ III. 16–29 — Propositions 57–61
 
 - **Codex Unit**: :doc:`/conics/book_03/index` (Heath pp. 97–101 · PDF 277–281)
 - **Geometric Plate**: ``fig_three_four_line_locus.svg``
-- **Euclid Foundations**: III.35, III.36, III.37
+- **Euclid Foundations**: :ref:`III.35 <euclid:iii.35>`, :ref:`III.36 <euclid:iii.36>`, :ref:`III.37 <euclid:iii.37>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``pappus``, ``newton``
-- **Doctrinal Summary**: Ratio of rectangles under segments of intersecting chords PO·OQ : RO·OS equals the ratio of squares on parallel tangents—generalizing Euclid III.35–36 (power of a point) from circles to all conics.
+- **Doctrinal Summary**: Ratio of rectangles under segments of intersecting chords PO·OQ : RO·OS equals the ratio of squares on parallel tangents—generalizing :ref:`Euclid III.35 <euclid:iii.35>`–:ref:`36 <euclid:iii.36>` (power of a point) from circles to all conics.
 
 .. _conc-iii-30-40-poles-polars:
 
@@ -209,7 +209,7 @@ III. 30–40 — Propositions 62–66
 
 - **Codex Unit**: :doc:`/conics/book_03/index` (Heath pp. 102–108 · PDF 282–288)
 - **Geometric Plate**: ``fig_harmonic_pole_polar.svg``
-- **Euclid Foundations**: VI.2, VI.4
+- **Euclid Foundations**: :ref:`VI.2 <euclid:vi.2>`, :ref:`VI.4 <euclid:vi.4>`
 - **GEOMETOR & Formal Links**: ``pappus``, ``mathlib4``, ``wildberger``
 - **Doctrinal Summary**: Harmonic properties of poles and polars: any secant through pole T is divided harmonically by the conic at R, R' and the chord of contact (polar) Qq at M: TR : TR' = MR : MR'.
 
@@ -220,7 +220,7 @@ III. 45–52 — Propositions 69–73
 
 - **Codex Unit**: :doc:`/conics/book_03/index` (Heath pp. 113–118 · PDF 293–298)
 - **Geometric Plate**: ``fig_central_conic_foci.svg``
-- **Euclid Foundations**: I.47, II.5, II.6, III.21, III.31
+- **Euclid Foundations**: :ref:`I.47 <euclid:i.47>`, :ref:`II.5 <euclid:ii.5>`, :ref:`II.6 <euclid:ii.6>`, :ref:`III.21 <euclid:iii.21>`, :ref:`III.31 <euclid:iii.31>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``pappus``, ``kepler``, ``wildberger``
 - **Doctrinal Summary**: Focal properties of central conics ('points arising out of the application', AS·SA' = b²): optical reflection equality (III.48 [Prop. 71]), pedal auxiliary circle (III.49 [Prop. 72]), and constant sum/difference SP ± S'P = AA' = 2a (III.51–52 [Prop. 73]).
 
@@ -231,7 +231,7 @@ III. 53–56 — Propositions 74–76
 
 - **Codex Unit**: :doc:`/conics/book_03/index` (Heath pp. 119–125 · PDF 299–305)
 - **Geometric Plate**: ``fig_three_four_line_locus.svg``
-- **Euclid Foundations**: VI.16, VI.23
+- **Euclid Foundations**: :ref:`VI.16 <euclid:vi.16>`, :ref:`VI.23 <euclid:vi.23>`
 - **GEOMETOR & Formal Links**: ``pappus``, ``descartes``
 - **Doctrinal Summary**: Projective product of tangent intercepts and synthetic key to the Three-Line and Four-Line Locus of Euclid, Apollonius, Pappus (Book VII), and Descartes (La Géométrie, 1637).
 
@@ -242,7 +242,7 @@ IV. 1–23 — Introductory Note to Book IV
 
 - **Codex Unit**: :doc:`/conics/book_04/index` (Heath pp. 126 · PDF 306)
 - **Geometric Plate**: ``fig_harmonic_pole_polar.svg``
-- **Euclid Foundations**: III.17, VI.4
+- **Euclid Foundations**: :ref:`III.17 <euclid:iii.17>`, :ref:`VI.4 <euclid:vi.4>`
 - **GEOMETOR & Formal Links**: ``pappus``, ``mathlib4``
 - **Doctrinal Summary**: Converse harmonic polar construction of tangents from an external point across single-branch and opposite-branch hyperbolas.
 
@@ -253,7 +253,7 @@ IV. 24–57 — Propositions 77–83
 
 - **Codex Unit**: :doc:`/conics/book_04/index` (Heath pp. 126–138 · PDF 306–318)
 - **Geometric Plate**: ``fig_four_point_conic_pencil.svg``
-- **Euclid Foundations**: III.10, III.13
+- **Euclid Foundations**: :ref:`III.10 <euclid:iii.10>`, :ref:`III.13 <euclid:iii.13>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``pappus``
 - **Doctrinal Summary**: Two distinct conics cannot share an arc (IV.24 [Prop. 77]), intersect in at most four points (IV.25, 38, 43, 55 [Props. 78–83]), and if tangent at one point meet in at most two others—the ancient foundation of Bézout's theorem (2 × 2 = 4) and five-point conic uniqueness.
 
@@ -264,7 +264,7 @@ V. 1–34 — Propositions 84–94
 
 - **Codex Unit**: :doc:`/conics/book_05/index` (Heath pp. 139–159 · PDF 319–339)
 - **Geometric Plate**: ``fig_normals_evolute.svg``
-- **Euclid Foundations**: I.19, III.7, III.8, III.16
+- **Euclid Foundations**: :ref:`I.19 <euclid:i.19>`, :ref:`III.7 <euclid:iii.7>`, :ref:`III.8 <euclid:iii.8>`, :ref:`III.16 <euclid:iii.16>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``archimedes``
 - **Doctrinal Summary**: Minimum and maximum straight lines from axis points to a conic; constant parabola subnormal NG = ½ p_a (V.13, 27) and central-conic subnormal proportion NG : CN = p_a : AA' (V.14–15, 28–29); perpendicularity of minimum/maximum lines to the tangent (normals).
 
@@ -275,7 +275,7 @@ V. 51–63 — Propositions 99–106
 
 - **Codex Unit**: :doc:`/conics/book_05/index` (Heath pp. 168–186 · PDF 348–366)
 - **Geometric Plate**: ``fig_normals_evolute.svg``
-- **Euclid Foundations**: II.5, V.8, VI.28
+- **Euclid Foundations**: :ref:`II.5 <euclid:ii.5>`, :ref:`V.8 <euclid:v.8>`, :ref:`VI.28 <euclid:vi.28>`
 - **GEOMETOR & Formal Links**: ``archimedes``, ``descartes``, ``wildberger``
 - **Doctrinal Summary**: Exact diorismos of the number of normals through an arbitrary point O (2, 3, or 4 normals), determining point-by-point the evolute envelope of every conic and constructing normal feet via an auxiliary rectangular hyperbola.
 
@@ -286,7 +286,7 @@ VI. 1–33 — Definitions 1–6 & Propositions 114–122
 
 - **Codex Unit**: :doc:`/conics/book_06/index` (Heath pp. 197–220 · PDF 377–400)
 - **Geometric Plate**: ``fig_oblique_cone_sections.svg``
-- **Euclid Foundations**: VI.Def.1, VI.20, XI.24
+- **Euclid Foundations**: :ref:`VI.Def.1 <euclid:vi.def.1>`, :ref:`VI.20 <euclid:vi.20>`, :ref:`XI.24 <euclid:xi.24>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``elements``
 - **Doctrinal Summary**: Congruence and similarity of conic sections and segments: all parabolas are similar (VI.11 [Prop. 115]); central conics are similar iff their figures d × p are similar (VI.12–13 [Prop. 116]); embedding any given conic inside a prescribed right cone (VI.28–30 [Props. 120–122]).
 
@@ -297,7 +297,7 @@ VII. 12, 13, 29, 30, 31 — Propositions 129 & 136
 
 - **Codex Unit**: :doc:`/conics/book_07/index` (Heath pp. 228–236 · PDF 408–416)
 - **Geometric Plate**: ``fig_conjugate_diameters_theorems.svg``
-- **Euclid Foundations**: I.35, I.47, II.5, II.6, VI.23
+- **Euclid Foundations**: :ref:`I.35 <euclid:i.35>`, :ref:`I.47 <euclid:i.47>`, :ref:`II.5 <euclid:ii.5>`, :ref:`II.6 <euclid:ii.6>`, :ref:`VI.23 <euclid:vi.23>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``wildberger``
 - **Doctrinal Summary**: Apollonius's First and Second Conjugate Diameter Theorems: (1) PP'² ± DD'² = AA'² ± BB'² (a'² ± b'² = a² ± b²); (2) area of circumscribed conjugate parallelogram LL'MM' equals rectangle of axes AA' · BB' (a'b' sin ω = ab).
 
@@ -308,7 +308,7 @@ VII. 33–51 — Propositions 137–147
 
 - **Codex Unit**: :doc:`/conics/book_07/index` (Heath pp. 236–254 · PDF 416–434)
 - **Geometric Plate**: ``fig_conjugate_diameters_theorems.svg``
-- **Euclid Foundations**: V.8, V.10, VI.27
+- **Euclid Foundations**: :ref:`V.8 <euclid:v.8>`, :ref:`V.10 <euclid:v.10>`, :ref:`VI.27 <euclid:vi.27>`
 - **GEOMETOR & Formal Links**: ``euclid``, ``ibn-al-haytham``, ``halley``
 - **Doctrinal Summary**: Extrema and monotonic variations of d' ± d'', d'·d'', p', and d'² ± p'² across conjugate diameters, forged explicitly as diorismos machinery for the lost Book VIII.
 
@@ -319,7 +319,7 @@ Pappus Synagoge VII (Περὶ ἐπαφῶν) — Intro Part II, Ch. I & Viète
 
 - **Codex Unit**: :doc:`/reconstructed/index` (Heath pp. lxviii · PDF 76)
 - **Geometric Plate**: ``fig_problem_of_apollonius_ccc.svg``
-- **Euclid Foundations**: III.17, III.36, IV.4, IV.5
+- **Euclid Foundations**: :ref:`III.17 <euclid:iii.17>`, :ref:`III.36 <euclid:iii.36>`, :ref:`IV.4 <euclid:iv.4>`, :ref:`IV.5 <euclid:iv.5>`
 - **GEOMETOR & Formal Links**: ``pappus``, ``elements``, ``etc``
 - **Doctrinal Summary**: Apollonius's On Tangencies: the ten contact problems (PPP through CCC, up to 8 tangent circles), reconstructed by Viète's Apollonius Gallus (1600) and connected to ETC X(181) (Apollonius Point).
 
@@ -330,7 +330,7 @@ Pappus Synagoge VII (Τόποι ἐπίπεδοι II) — Circle of Apollonius &
 
 - **Codex Unit**: :doc:`/reconstructed/index` (Heath pp. lxviii, cxxv–cxxvi · PDF 76, 133–134)
 - **Geometric Plate**: ``fig_apollonius_circle_locus.svg``
-- **Euclid Foundations**: VI.3, VI.A
+- **Euclid Foundations**: :ref:`VI.3 <euclid:vi.3>`, VI.A
 - **GEOMETOR & Formal Links**: ``pappus``, ``elements``, ``etc``, ``wildberger``
 - **Doctrinal Summary**: Apollonius's Plane Loci Book II: the locus PA : PB = k (k ≠ 1) is the Circle of Apollonius on harmonic diameter H_in H_ex; the three Apollonius circles of a triangle form a coaxal pencil intersecting at the Isodynamic Points X(15) and X(16), alongside Cutting Off of a Ratio, Determinate Section, and Inclinations.
 

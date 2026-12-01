@@ -5,6 +5,7 @@
 :folio: Heath 1896, Intro pp. lxviii, cxxv–clvi (PDF 76, 133–164); Pappus Synagoge VII
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_apollonius_circle_locus.svg
+:card_image: _static/figures/fig_apollonius_circle_locus.svg
 
 .. _conc-pappus-vii-plane-loci-apollonius-circle:
 

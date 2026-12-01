@@ -5,6 +5,8 @@
 :title: Preface & General Introduction: From Oblique Cone to Prefatory Letters
 :hero: /_static/figures/fig_oblique_cone_sections.svg
 :folio: Heath 1896, pp. vii–xii, xvii–lxxxvi (PDF 15–20, 25–94)
+:excerpt: Introduces the historical evolution of conic sections from Menaechmus, Aristaeus, Euclid, and Archimedes to Apollonius's unified oblique-cone generation, together with his prefatory letters to Eudemus and Attalus.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. _unit-0-preface-intro-en:
 .. _unit-0-preface-intro-summary:

@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 231–254 (PDF 411–434)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_conjugate_diameters_theorems.svg
+:excerpt: Determines exact maxima, minima, and inequality bounds for sums, differences, and ratios of conjugate diameters across ellipses and hyperbolas as diorismoi for the lost Book VIII.
+:card_image: _static/figures/fig_conjugate_diameters_theorems.svg
 
 .. _conc-vii-33-51-extrema:
 

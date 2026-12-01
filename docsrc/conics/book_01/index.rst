@@ -5,6 +5,8 @@
 :title: Book I: Generation of the Cone & Fundamental Symptoms
 :hero: /_static/figures/fig_application_of_areas.svg
 :folio: Heath 1896, Props. 1–27 [I. 1–60], pp. 1–52 (PDF 181–232)
+:excerpt: Generates the parabola, ellipse, hyperbola, and opposite branches from a single oblique double cone, derives their symptoms by application of areas, and establishes tangents, harmonic division, and change of diameter.
+:card_image: _static/figures/fig_application_of_areas.svg
 
 .. _unit-1-book-1-en:
 .. _unit-1-book-1-summary:

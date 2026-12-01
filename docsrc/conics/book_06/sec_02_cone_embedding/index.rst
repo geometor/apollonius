@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 197–220 (PDF 377–400)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_oblique_cone_sections.svg
+:excerpt: Solves the inverse embedding problem of cutting a conic congruent to any prescribed parabola, hyperbola, or ellipse from a given right circular cone together with its exact existence diorismos.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. folio:: Heath 1896, pp. 197–220 (PDF 377–400)
 
