@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 1–8 (PDF 181–188)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_oblique_cone_sections.svg
+:excerpt: Defines the oblique double circular cone, axial triangle, diameter, and ordinates, establishing the two families of circular sections (including subcontrary sections) and general planar cuts.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. _conc-i-1-10-cone:
 

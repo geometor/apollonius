@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 22–52 (PDF 202–232)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_tangent_harmonic_division.svg
+:excerpt: Constructs tangents to all conics, proves harmonic division along diameters and polar chords, and demonstrates invariance of the symptom under change to arbitrary oblique conjugate diameters.
+:card_image: _static/figures/fig_tangent_harmonic_division.svg
 
 .. _conc-i-33-38-tangents:
 .. _conc-i-49-51-coordinate-change:

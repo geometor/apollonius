@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 113–118 (PDF 293–298)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_central_conic_foci.svg
+:excerpt: Defines the foci of the ellipse and hyperbola by application of areas along the principal axis, proving the optical reflection law and the constant sum or difference of focal distances.
+:card_image: _static/figures/fig_central_conic_foci.svg
 
 .. _conc-iii-45-52-foci:
 

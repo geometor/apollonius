@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 102–108 (PDF 282–288)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_harmonic_pole_polar.svg
+:card_image: _static/figures/fig_harmonic_pole_polar.svg
 
 .. _conc-iii-30-40-poles-polars:
 

@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 197–220 (PDF 377–400)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_oblique_cone_sections.svg
+:excerpt: Establishes exact criteria for equal and similar conic sections via axial parameters and ordinate proportions, proving universal similarity of parabolas and axis-ratio similarity of central conics.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. _conc-vi-1-33-similarity-cones:
 

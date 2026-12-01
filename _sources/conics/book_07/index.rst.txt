@@ -5,6 +5,8 @@
 :title: Book VII: Conjugate Diameter Theorems & Extrema
 :hero: /_static/figures/fig_conjugate_diameters_theorems.svg
 :folio: Heath 1896, pp. 221–254 (PDF 401–434)
+:excerpt: Proves Apollonius's celebrated conjugate-diameter invariants—the constant sum or difference of squared conjugate semi-diameters and constant bounding parallelogram area—and bounds their extrema for Book VIII.
+:card_image: _static/figures/fig_conjugate_diameters_theorems.svg
 
 .. _conics-book-7:
 

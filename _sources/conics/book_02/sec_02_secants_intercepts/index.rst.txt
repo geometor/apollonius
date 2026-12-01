@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 56–63 (PDF 236–243)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_hyperbola_asymptotes_secant.svg
+:excerpt: Proves that tangent segments between asymptotes are bisected at the point of contact, that secants cut equal intercepts between the curve and asymptotes, and that the asymptotic rectangle xy is constant.
+:card_image: _static/figures/fig_hyperbola_asymptotes_secant.svg
 
 .. _conc-ii-15-23-conjugate-hyperbolas:
 

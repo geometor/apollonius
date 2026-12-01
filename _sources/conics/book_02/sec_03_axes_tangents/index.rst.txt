@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. 72–94 (PDF 252–274)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_tangent_harmonic_division.svg
+:excerpt: Gives pure straightedge-and-compass constructions to find the diameter, center, principal axes, and tangents from an external point or parallel to a given line for any drawn conic section.
+:card_image: _static/figures/fig_tangent_harmonic_division.svg
 
 .. _conc-ii-44-53-axes-tangents:
 

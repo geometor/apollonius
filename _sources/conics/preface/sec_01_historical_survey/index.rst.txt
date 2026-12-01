@@ -5,6 +5,8 @@
 :folio: Heath 1896, pp. vii–xii, xvii–lxxxvi (PDF 15–20, 25–94)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_oblique_cone_sections.svg
+:excerpt: Traces how Greek geometry progressed from cutting three distinct right circular cones to Apollonius's unified derivation of the parabola, ellipse, hyperbola, and opposite branches from a single oblique scalene cone.
+:card_image: _static/figures/fig_oblique_cone_sections.svg
 
 .. folio:: Heath 1896, pp. vii–xii, xvii–lxxxvi (PDF 15–20, 25–94)
 

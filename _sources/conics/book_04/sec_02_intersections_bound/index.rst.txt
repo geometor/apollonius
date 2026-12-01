@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 126–138 (PDF 306–318)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_four_point_conic_pencil.svg
+:card_image: _static/figures/fig_four_point_conic_pencil.svg
 
 .. _conc-iv-24-57-intersections:
 

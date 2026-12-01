@@ -19,7 +19,7 @@ parabolē (παραβολή)
 - **Latin**: parabola
 - **English Rendering**: parabola (exact application)
 - **Heath (1896) Loci**: I.11 [Prop. 1], pp. lxxx–lxxxiv, 8–9
-- **Definition**: Coined by Apollonius in I.11 from Euclidean application of areas (VI.27–29): the square on the ordinate QV equals the rectangle applied exactly along the latus rectum PL with width equal to the abscissa PV (y² = px), neither exceeding nor falling short.
+- **Definition**: Coined by Apollonius in I.11 from Euclidean application of areas (:ref:`VI.27 <euclid:vi.27>`–:ref:`29 <euclid:vi.29>`): the square on the ordinate QV equals the rectangle applied exactly along the latus rectum PL with width equal to the abscissa PV (y² = px), neither exceeding nor falling short.
 
 .. _term-elleipsis:
 
@@ -30,7 +30,7 @@ elleipsis (ἔλλειψις)
 - **Latin**: ellipsis
 - **English Rendering**: ellipse (application falling short)
 - **Heath (1896) Loci**: I.13 [Prop. 3], pp. lxxx–lxxxiv, 11–13
-- **Definition**: Coined by Apollonius in I.13 from Euclid VI.28: the square on the ordinate QV equals a rectangle applied to the latus rectum p with width PV, falling short (ἐλλεῖπον) by a figure similar and similarly situated to the rectangle contained by the transverse diameter d and parameter p: y² = px − (p/d)x².
+- **Definition**: Coined by Apollonius in I.13 from :ref:`Euclid VI.28 <euclid:vi.28>`: the square on the ordinate QV equals a rectangle applied to the latus rectum p with width PV, falling short (ἐλλεῖπον) by a figure similar and similarly situated to the rectangle contained by the transverse diameter d and parameter p: y² = px − (p/d)x².
 
 .. _term-hyperbole:
 
@@ -41,7 +41,7 @@ hyperbolē (ὑπερβολή)
 - **Latin**: hyperbola
 - **English Rendering**: hyperbola (application exceeding)
 - **Heath (1896) Loci**: I.12 [Prop. 2], pp. lxxx–lxxxiv, 9–11
-- **Definition**: Coined by Apollonius in I.12 from Euclid VI.29: the square on the ordinate QV equals a rectangle applied to the latus rectum p with width PV, exceeding (ὑπερβάλλον) by a figure similar and similarly situated to the rectangle contained by the transverse diameter d and parameter p: y² = px + (p/d)x².
+- **Definition**: Coined by Apollonius in I.12 from :ref:`Euclid VI.29 <euclid:vi.29>`: the square on the ordinate QV equals a rectangle applied to the latus rectum p with width PV, exceeding (ὑπερβάλλον) by a figure similar and similarly situated to the rectangle contained by the transverse diameter d and parameter p: y² = px + (p/d)x².
 
 .. _term-orthia:
 

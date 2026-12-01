@@ -5,6 +5,7 @@
 :folio: Heath 1896, pp. 53–56 (PDF 233–236)
 :tracks: English: index | Summary: summary | Notes: notes
 :hero: /_static/figures/fig_hyperbola_asymptotes_secant.svg
+:card_image: _static/figures/fig_hyperbola_asymptotes_secant.svg
 
 .. _conc-ii-1-14-asymptotes:
 
