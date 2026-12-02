@@ -2750,6 +2750,29 @@
         ]
       }
     },
+    "sources/conics/index": {
+      "id": "sources/conics/index",
+      "docname": "sources/conics/index",
+      "type": "source_record",
+      "title": "Conics — Sources & Build",
+      "url": "https://geometor.github.io/apollonius/sources/conics/",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Apollonius’s masterwork on second-degree curves, spanning cone sections, diameters and asymptotes, harmonic poles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image": "https://geometor.github.io/apollonius/_static/figures/fig_oblique_cone_sections.svg",
+      "image_alt": "Conics — Sources & Build",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "labels": [
+        "sources-conics"
+      ]
+    },
     "sources/descartes-1637": {
       "id": "sources/descartes-1637",
       "docname": "sources/descartes-1637",
@@ -2782,8 +2805,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/apollonius/sources/",
       "kicker": "GEOMETOR • apollonius",
-      "description": "Primary archival witnesses, manuscripts, and critical editions used to prepare this Digital Scriptorium edition.",
-      "description_source": "meta",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -2812,6 +2835,29 @@
       },
       "labels": [
         "cite-mathlib4-polepolar"
+      ]
+    },
+    "sources/reconstructed/index": {
+      "id": "sources/reconstructed/index",
+      "docname": "sources/reconstructed/index",
+      "type": "source_record",
+      "title": "Reconstructed Analytic Works — Sources & Build",
+      "url": "https://geometor.github.io/apollonius/sources/reconstructed/",
+      "kicker": "GEOMETOR • apollonius",
+      "description": "Restorations of Apollonius’s six two-book treatises from the ancient Treasury of Analysis: Cutting Off of a Ratio, Cutting Off of an Area, Determinate Section, Tangencies (CCC), Inclinations…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
+      "image": "https://geometor.github.io/apollonius/_static/figures/fig_problem_of_apollonius_ccc.svg",
+      "image_alt": "Reconstructed Analytic Works — Sources & Build",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "labels": [
+        "sources-reconstructed"
       ]
     },
     "usage/index": {
@@ -2972,9 +3018,11 @@
     "unit-7-lost-works-pappus-summary": "reconstructed/index",
     "unit-7-lost-works-pappus-notes": "reconstructed/index",
     "conics-lost-works": "reconstructed/index",
+    "sources-conics": "sources/conics/index",
     "cite-descartes-1637": "sources/descartes-1637",
     "sources": "sources/index",
     "cite-mathlib4-polepolar": "sources/mathlib4-polepolar",
+    "sources-reconstructed": "sources/reconstructed/index",
     "usage": "usage/index"
   }
 }
