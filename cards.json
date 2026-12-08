@@ -1727,6 +1727,7 @@
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image": "https://geometor.github.io/apollonius/_static/figures/fig_oblique_cone_sections.svg",
       "image_alt": "Conics",
+      "media_style": "vector",
       "facets": {
         "author": "Apollonius of Perga",
         "year": "-200",
@@ -2575,6 +2576,7 @@
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image": "https://geometor.github.io/apollonius/_static/figures/fig_problem_of_apollonius_ccc.svg",
       "image_alt": "Reconstructed Analytic Works",
+      "media_style": "vector",
       "facets": {
         "author": "Apollonius of Perga",
         "year": "-200",
@@ -2805,7 +2807,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/apollonius/sources/",
       "kicker": "GEOMETOR • apollonius",
-      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description": "Primary archival witnesses and critical editions underlying the works in this archive.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/apollonius/_static/medallion.svg",
       "image_alt": "Sources",
