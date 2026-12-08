@@ -11,20 +11,12 @@
 Conics — Sources & Build
 ========================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Conics </conics/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Conics </conics/index>`
 
 The Journey
 -----------
 
-*Conics* is transcribed directly from Public Domain archival scans indexed in ``resources/conics/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/conics/`` compile into synchronized reading tracks (EN · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
-
-.. include:: _stats.rst.inc
+*Conics* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

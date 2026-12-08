@@ -16,6 +16,7 @@
 :kicker: Heath Critical Edition · 1896 · Books I–VII · 147 Propositions
 :description: Apollonius's masterwork on second-degree curves, spanning cone sections, diameters and asymptotes, harmonic poles.
 :card_image: _static/figures/fig_oblique_cone_sections.svg
+:media_style: vector
 
 .. _conics-codex:
 
